@@ -1,0 +1,28 @@
+{
+  "name": "figma-token-compliance-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze Figma components for design token compliance",
+  "main": "src/scripts/analyzeFile.js",
+  "type": "module",
+  "scripts": {
+    "analyze:file": "node src/scripts/analyzeFile.js",
+    "analyze:team": "node src/scripts/analyzeTeam.js",
+    "report": "node src/scripts/generateReport.js",
+    "sync-tokens": "node src/scripts/syncTokens.js"
+  },
+  "keywords": [
+    "figma",
+    "tokens",
+    "design-system",
+    "compliance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "csv-stringify": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
